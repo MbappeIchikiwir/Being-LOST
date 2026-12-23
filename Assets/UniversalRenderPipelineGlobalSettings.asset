@@ -72,6 +72,7 @@ MonoBehaviour:
       - rid: 7949439489271398530
       - rid: 7949439489271398531
       - rid: 7949439489271398532
+<<<<<<< Updated upstream
       - rid: 6385843110998966275
       - rid: 6385843110998966276
       - rid: 6385843110998966277
@@ -80,6 +81,16 @@ MonoBehaviour:
       - rid: 6385843110998966280
       - rid: 6385843110998966281
       - rid: 6385843110998966282
+=======
+      - rid: 6385843111753940992
+      - rid: 6385843111753940993
+      - rid: 6385843111753940994
+      - rid: 6385843111753940995
+      - rid: 6385843111753940996
+      - rid: 6385843111753940997
+      - rid: 6385843111753940998
+      - rid: 6385843111753940999
+>>>>>>> Stashed changes
     m_RuntimeSettings:
       m_List: []
   m_AssetVersion: 14
@@ -105,18 +116,30 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
+<<<<<<< Updated upstream
     - rid: 6385843110998966275
+=======
+    - rid: 6385843111753940992
+>>>>>>> Stashed changes
       type: {class: Shadow2DGeometrySettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_Version: 0
         m_Generators: []
         m_GeometryVersion: 0
+<<<<<<< Updated upstream
     - rid: 6385843110998966276
+=======
+    - rid: 6385843111753940993
+>>>>>>> Stashed changes
       type: {class: URPLightFalloffSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 1
         m_LightFalloffMode: 0
+<<<<<<< Updated upstream
     - rid: 6385843110998966277
+=======
+    - rid: 6385843111753940994
+>>>>>>> Stashed changes
       type: {class: SurfaceCacheRenderPipelineResourceSet, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 7
@@ -127,22 +150,38 @@ MonoBehaviour:
         m_DebugShader: {fileID: 7200000, guid: 4d40202dfa5473d44bcdc97e00d74703, type: 3}
         m_FlatNormalResolutionShader: {fileID: 7200000, guid: 134e9451a58aaba43ba713adbd103d92, type: 3}
         m_ScreenResolveDenoisingShader: {fileID: 7200000, guid: 9aaca22ca1855764983a8f22970677a9, type: 3}
+<<<<<<< Updated upstream
     - rid: 6385843110998966278
+=======
+    - rid: 6385843111753940995
+>>>>>>> Stashed changes
       type: {class: URPExposureSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         version: 1
         m_UseExposure: 0
+<<<<<<< Updated upstream
     - rid: 6385843110998966279
+=======
+    - rid: 6385843111753940996
+>>>>>>> Stashed changes
       type: {class: URPShadowBiasSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 1
         m_DepthBiasMode: 0
+<<<<<<< Updated upstream
     - rid: 6385843110998966280
+=======
+    - rid: 6385843111753940997
+>>>>>>> Stashed changes
       type: {class: RenderingCapabilitiesSettings, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 0
         m_UseGlobalConstantBuffer: 0
+<<<<<<< Updated upstream
     - rid: 6385843110998966281
+=======
+    - rid: 6385843111753940998
+>>>>>>> Stashed changes
       type: {class: SurfaceCacheRenderPipelineResourceSet, ns: UnityEngine.Rendering, asm: Unity.SurfaceCache.Runtime}
       data:
         m_Version: 5
@@ -157,7 +196,11 @@ MonoBehaviour:
         m_PatchAllocationShader: {fileID: 7200000, guid: b271ec1ddd8048458fa529e8e7cfe960, type: 3}
         m_EmissiveTriangleAdditionComputeShader: {fileID: 7200000, guid: 2e583cebf11e4785b8a5b0d8f7b20ab6, type: 3}
         m_EmissiveTriangleRemovalComputeShader: {fileID: 7200000, guid: 3d386645a85b4e758a7b7eb1bf87fa24, type: 3}
+<<<<<<< Updated upstream
     - rid: 6385843110998966282
+=======
+    - rid: 6385843111753940999
+>>>>>>> Stashed changes
       type: {class: UpscalerReactiveMaskResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 0
